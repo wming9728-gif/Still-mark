@@ -14,7 +14,7 @@
 
 [English](README.md) · **简体中文**
 
-![Still mark](docs/screenshots/split-zh-CN.png)
+![分栏模式：左边输入，右边的预览随之更新](docs/screenshots/live-preview-en.gif)
 
 </div>
 

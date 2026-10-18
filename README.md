@@ -14,7 +14,7 @@ No account. No network. No subscription. Just open your `.md` and read.
 
 **English** · [简体中文](README.zh-CN.md)
 
-![Still mark](docs/screenshots/split-en.png)
+![Typing in Split view: the preview follows as you type](docs/screenshots/live-preview-en.gif)
 
 </div>
 
