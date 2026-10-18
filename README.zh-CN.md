@@ -1,16 +1,44 @@
+<div align="center">
+
 # Still mark 墨
+
+**免费、离线的 Windows Markdown 阅读器和编辑器，绝不弄坏你的文件。**
+
+不用注册，不用联网，不用订阅。打开 `.md` 就能读。
+
+[![下载](https://img.shields.io/github/v/release/wming9728-gif/Still-mark?label=%E4%B8%8B%E8%BD%BD&style=for-the-badge)](https://github.com/wming9728-gif/Still-mark/releases/latest)
+
+![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Offline](https://img.shields.io/badge/100%25-offline-success)
 
 [English](README.md) · **简体中文**
 
-Windows 本地 Markdown 阅读与编辑器。离线运行，无需账户、网络或付费服务。界面支持简体中文与英文。
+![Still mark](docs/screenshots/split-zh-CN.png)
 
-![分栏模式](docs/screenshots/split-zh-CN.png)
+</div>
+
+## 为什么选 Still mark？
+
+- 🔒 **完全离线，保护隐私** —— 没有账号，不用登录，不上传任何数据。
+- 🛡️ **文件绝对安全** —— 保留原来的编码和换行符；安全保存，不会写坏一半；别的程序改了文件会提醒你；崩溃后可以找回没保存的内容。
+- 📖 **为阅读而设计** —— 清爽的排版，浅色 / 深色主题，左侧目录一键跳转标题。
+- ✍️ **需要时也能编辑** —— 阅读 / 分栏 / 编辑三种模式，实时预览同步滚动，带格式工具栏。
+- 📦 **上手简单** —— 安装版或便携版任选，不需要管理员权限，不用装 .NET。
+
+支持 GitHub 风格的表格、任务列表、脚注、代码高亮，可以导出 HTML 和打印。界面支持简体中文和英文。
+
+## 下载
+
+在 **[Releases](https://github.com/wming9728-gif/Still-mark/releases/latest)** 下载安装版或便携版。
+
+> 程序暂时没有数字签名，第一次运行时 Windows 可能提示“Windows 已保护你的电脑”，点 **更多信息 → 仍要运行** 即可。可以用 `SHA256SUMS.txt` 校验文件。
+
+---
 
 ## 运行
 
-从 [Releases](https://github.com/wming9728-gif/Still-mark/releases) 页面下载安装版或便携版：运行 `StillMark-<版本>-setup.exe` 安装后，从开始菜单启动；或者解压 `StillMark-<版本>-portable.zip`，运行其中的 `StillMark\StillMark.exe`。可以打开 [docs/example.zh-CN.md](docs/example.zh-CN.md) 快速体验。
-
-程序没有数字签名，第一次运行时 Windows 可能提示“Windows 已保护你的电脑”，点“更多信息”，再点“仍要运行”即可。同一页面的 `SHA256SUMS.txt` 可以用来核对下载的文件是否完整。
+运行 `StillMark-<版本>-setup.exe` 安装后，从开始菜单启动；或者解压 `StillMark-<版本>-portable.zip`，运行其中的 `StillMark\StillMark.exe`。可以打开 [docs/example.zh-CN.md](docs/example.zh-CN.md) 快速体验。
 
 也可以从源码自己构建（见[关于构建](#关于构建)）：便携版位于 `dist\StillMark\StillMark.exe`，安装包位于 `dist\installer\StillMark-<版本>-setup.exe`。
 
@@ -158,7 +186,7 @@ Releases 页面上的发布包由 GitHub Actions 上的 Build 工作流（[.gith
 
 ## 代码签名
 
-Still mark 没有代码签名：`StillMark.exe`、安装程序和卸载程序都不带数字签名。Windows 因此给出提示时的处理方法见[运行](#运行)。
+Still mark 没有代码签名：`StillMark.exe`、安装程序和卸载程序都不带数字签名。Windows 因此给出提示时的处理方法见[下载](#下载)。
 
 ## 隐私
 

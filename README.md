@@ -1,16 +1,44 @@
+<div align="center">
+
 # Still mark
+
+**A free, offline Markdown reader & editor for Windows that never breaks your files.**
+
+No account. No network. No subscription. Just open your `.md` and read.
+
+[![Download](https://img.shields.io/github/v/release/wming9728-gif/Still-mark?label=Download&style=for-the-badge)](https://github.com/wming9728-gif/Still-mark/releases/latest)
+
+![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Offline](https://img.shields.io/badge/100%25-offline-success)
 
 **English** · [简体中文](README.zh-CN.md)
 
-A local Markdown reader and editor for Windows. It runs completely offline — no account, network or paid service needed. The interface is available in English and Simplified Chinese.
+![Still mark](docs/screenshots/split-en.png)
 
-![Split view](docs/screenshots/split-en.png)
+</div>
+
+## Why Still mark?
+
+- 🔒 **100% offline and private** — no account, no login, no data sent anywhere.
+- 🛡️ **Your files stay safe** — keeps the original encoding and line endings, saves safely (never half-written), warns you if another program changes the file, and can restore unsaved work after a crash.
+- 📖 **Made for reading** — clean typography, light / dark theme, and an outline to jump between headings.
+- ✍️ **Edit when you need to** — Read / Split / Edit modes, live preview that scrolls with you, and a formatting toolbar.
+- 📦 **Easy to run** — installer or portable zip. No admin rights, no .NET to install.
+
+Supports GitHub-style tables, task lists, footnotes, code highlighting, export to HTML, and printing. Interface in English and 简体中文.
+
+## Download
+
+Get the installer or portable version from **[Releases](https://github.com/wming9728-gif/Still-mark/releases/latest)**.
+
+> Still mark is not code-signed yet, so Windows may show "Windows protected your PC" the first time. Click **More info → Run anyway**. You can check the files with `SHA256SUMS.txt`.
+
+---
 
 ## Run it
 
-Download the installer or the portable version from [Releases](https://github.com/wming9728-gif/Still-mark/releases): run `StillMark-<version>-setup.exe` and start Still mark from the Start menu, or unzip `StillMark-<version>-portable.zip` and run `StillMark\StillMark.exe` inside it. Open [docs/example.md](docs/example.md) for a quick tour.
-
-Still mark is not code-signed, so the first time it runs Windows may show "Windows protected your PC"; click "More info", then "Run anyway". `SHA256SUMS.txt` on the same page lets you check that the downloaded files are intact.
+Run `StillMark-<version>-setup.exe` and start Still mark from the Start menu, or unzip `StillMark-<version>-portable.zip` and run `StillMark\StillMark.exe` inside it. Open [docs/example.md](docs/example.md) for a quick tour.
 
 You can also build it from source (see [Building](#building)): the portable program ends up in `dist\StillMark\StillMark.exe`, the installer in `dist\installer\StillMark-<version>-setup.exe`.
 
@@ -158,7 +186,7 @@ Typography: a clean sans-serif layout with GitHub-style tables and code blocks, 
 
 ## Code signing
 
-Still mark is not code-signed: `StillMark.exe`, the installer and the uninstaller carry no digital signature. What to do when Windows warns about this is described under [Run it](#run-it).
+Still mark is not code-signed: `StillMark.exe`, the installer and the uninstaller carry no digital signature. What to do when Windows warns about this is described under [Download](#download).
 
 ## Privacy
 
